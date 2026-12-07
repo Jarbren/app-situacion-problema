@@ -1,0 +1,10 @@
+# Colores y tipografía de la app. Streamlit lee este archivo al abrir la app.
+# Cambia los colores para darle a la app su propio estilo. Los colores van en
+# formato hexadecimal (por ejemplo "#2563eb"); cualquier selector de colores los da.
+# Después de cambiar este archivo, detén la app en Thonny y vuelve a ejecutarla.
+[theme]
+primaryColor = "#0F766E"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+font = "sans serif"
